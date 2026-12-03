@@ -61,7 +61,7 @@ The day on 15/08/2026 is Saturday
 
 ## 👨‍💻 Author
 
-**<Shivam>**
+**Shivam**
 
 
 ## 📄 License
